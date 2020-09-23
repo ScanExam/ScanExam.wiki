@@ -8,6 +8,14 @@
 </thead>
 <tbody>
 <tr>
+<td rowspan=2 style="text-align:center">Tout identifiant</td>
+<td style="text-align:center">En anglais</td>
+<td rowspan=2 style="text-align:center"><code>getIterator</code></td>
+</tr>
+<tr>
+<td style="text-align:center">Plus long que 3 lettres<br/>Sauf variables d'itération (<code>i</code>)</td>
+</tr>
+<tr>
 <td style="text-align:center">Nom de variables</td>
 <td style="text-align:center">Lower Camel Case</td>
 <td style="text-align:center"><code>foo</code>, <code>fooBar</code></td>
@@ -33,9 +41,20 @@
 <td style="text-align:center"><code>fr.istic.scanexam</code></td>
 </tr>
 <tr>
-<td style="text-align:center">Nom de fonctions</td>
-<td style="text-align:center">Lower Camel Case<br/>Commence par un verbe d&#39;action</td>
-<td style="text-align:center"><code>getFoo</code>, <code>defineBar</code></td>
+<td rowspan=2 style="text-align:center">Nom de fonctions</td>
+<td style="text-align:center">Lower Camel Case</td>
+<td rowspan=2 style="text-align:center"><code>getFoo</code>, <code>defineBar</code></td>
+</tr>
+<td>Commence par un verbe d&#39;action</td>
+<tr>
+<td style="text-align:center">Opérateurs binaires</td>
+<td style="text-align:center">Doit être entouré de deux espaces</td>
+<td style="text-align:center"><code>a + b</code>, <code>a || b</code></td>
+</tr>
+<tr>
+<td style="text-align:center">Séparateurs</td>
+<td style="text-align:center">Doit être suivi d'un espace</td>
+<td style="text-align:center"><code>a, b</code>, <code>a; b</code></td>
 </tr>
 </tbody>
 </table>
