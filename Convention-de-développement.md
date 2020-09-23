@@ -8,12 +8,15 @@
 </thead>
 <tbody>
 <tr>
-<td rowspan=2 style="text-align:center">Tout identifiant</td>
+<td rowspan=3 style="text-align:center">Tout identifiant</td>
 <td style="text-align:center">En anglais</td>
-<td rowspan=2 style="text-align:center"><code>getIterator</code></td>
+<td rowspan=3 style="text-align:center"><code>getIterator</code></td>
 </tr>
 <tr>
 <td style="text-align:center">Plus long que 3 lettres<br/>Sauf variables d'itération (<code>i</code>)</td>
+</tr>
+<tr>
+<td style="text-align:center">Nom significatif</td>
 </tr>
 <tr>
 <td style="text-align:center">Nom de variables</td>
