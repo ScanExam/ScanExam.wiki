@@ -1,3 +1,7 @@
+Dans ce document, sauf si spécifié, le terme ``objet`` renvoie non pas à la notion d'instances de classe mais d'entités Java (classes, fonctions, attributs...).
+
+## Conventions de nommage
+
 <table>
 <thead>
 <tr>
@@ -61,3 +65,23 @@
 </tr>
 </tbody>
 </table>
+
+## JavaDoc
+
+Quoi documenter ?
+* Les Classes (Enums/Interfaces/Records)
+* Les Attributs
+* Les Fonctions
+
+Comment ?
+* Entièrement en Français
+* Tout objet cité doit être précédé d'une courte phrase le décrivant
+* Éviter les phrases trop longues
+
+## Git
+
+* Ne pas commit du code qui ne compile pas
+* Mettre des messages de commits explicatifs
+* Ne pas dépasser les 50 caractères
+
+
