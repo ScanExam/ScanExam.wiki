@@ -7,7 +7,7 @@ Ce fichier est a remplir par sa propre initiative.
 
 ***
 
-* BEUREL Luca : 
+* Beurel Luca : 
 * Caruana Romain :
 * Cochet Julien :
 * Danlos Benjamin :
