@@ -13,7 +13,7 @@ Ce fichier est a remplir par sa propre initiative.
 * Danlos Benjamin :
 * Degas	Antoine :
 * Ghouti Terki Rida :
-* Giraudet Theo :
+* Giraudet Théo :
 * Guibert Thomas :
 * Lalande-Marchand Arthur :
 * Leloup Alexis :
